@@ -1,0 +1,74 @@
+[
+  {
+    "case_id": "random_test:4452",
+    "category": "neutrality_confusion",
+    "evidence": "Hill's return and suspension are reported; her acceptance of punishment is not author praise.",
+    "target": "Jemele Hill",
+    "gold": "Neutral",
+    "original_prediction": "Positive"
+  },
+  {
+    "case_id": "random_test:4429",
+    "category": "mixed_sentiment",
+    "evidence": "Cormier's championship and determination coexist with repeated losses to Jones.",
+    "target": "Daniel Cormier",
+    "gold": "Positive",
+    "original_prediction": "Neutral"
+  },
+  {
+    "case_id": "fixed_test:4813",
+    "category": "neutrality_confusion",
+    "evidence": "Reporting on the investigation and political concerns does not itself endorse Trump.",
+    "target": "Trump",
+    "gold": "Neutral",
+    "original_prediction": "Positive"
+  },
+  {
+    "case_id": "random_test:4091",
+    "category": "neutrality_confusion",
+    "evidence": "Darkwa's award and rushing achievement are favorable events, not necessarily author approval.",
+    "target": "Orleans Darkwa",
+    "gold": "Neutral",
+    "original_prediction": "Positive"
+  },
+  {
+    "case_id": "random_test:4369",
+    "category": "mixed_sentiment",
+    "evidence": "Gorsuch's civility speech and unpaid appearance coexist with ethics concerns about the venue.",
+    "target": "Neil Gorsuch",
+    "gold": "Positive",
+    "original_prediction": "Neutral"
+  },
+  {
+    "case_id": "random_test:4511",
+    "category": "mixed_sentiment",
+    "evidence": "Levine is described as a lauded maestro while allegations and an investigation dominate the report.",
+    "target": "James Levine",
+    "gold": "Positive",
+    "original_prediction": "Neutral"
+  },
+  {
+    "case_id": "random_test:4506",
+    "category": "quoted_sentiment",
+    "evidence": "Supportive reactions to Hill and criticism of ESPN are attributed to others; author endorsement is less direct.",
+    "target": "Jemele Hill",
+    "gold": "Positive",
+    "original_prediction": "Neutral"
+  },
+  {
+    "case_id": "random_test:4005",
+    "category": "quoted_sentiment",
+    "evidence": "Khan's controversial statements are presented alongside her advertising role; distinguishing her words from the article's critical framing is important.",
+    "target": "Amena Khan",
+    "gold": "Negative",
+    "original_prediction": "Neutral"
+  },
+  {
+    "case_id": "random_test:4310",
+    "category": "quoted_sentiment",
+    "evidence": "The alleged offer to obtain damaging remarks about Moore is attributed to an impersonator; reporting it is not endorsement.",
+    "target": "Roy Moore",
+    "gold": "Neutral",
+    "original_prediction": "Positive"
+  }
+]
