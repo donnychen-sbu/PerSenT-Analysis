@@ -96,7 +96,7 @@ Trained models are saved in `artifacts/`.
 
 Generated tables and figures are available in `results/analysis/`.
 
-Trained model download: [Add link after training]
+Trained model download: [Google Drive Link](https://drive.google.com/drive/folders/1tdf0-I9r1R3KxcCP0jKDMs1y9rmtDWp2?usp=sharing)
 
 ## Dataset and References
 
